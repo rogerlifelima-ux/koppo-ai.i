@@ -1,0 +1,2 @@
+# koppo-ai.i
+AI
